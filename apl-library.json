@@ -3,7 +3,7 @@
  "package": "west",
  "version": "1.0.0",
  "title": "مكتبة west للغة APL",
- "description": "مكتبة west للغة APL. كلمات عربية للغة APL تلف حزمة west.",
+ "description": "إدارة مشاريع Zephyr وتعدّد المستودعات بأسماء عربية: الأوامر والإعداد.",
  "entry": "west_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
